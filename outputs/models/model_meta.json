@@ -1,0 +1,106 @@
+{
+  "best_model_name": "Logistic Regression",
+  "features": [
+    "IS_HOME",
+    "OPS",
+    "HR",
+    "BB",
+    "SO",
+    "ERR",
+    "E_OPS",
+    "E_HR",
+    "E_BB",
+    "E_SO",
+    "E_ERR"
+  ],
+  "metrics": {
+    "Model": "Logistic Regression",
+    "CV_Accuracy": 0.8751,
+    "CV_F1": 0.8867,
+    "CV_ROC_AUC": 0.9478,
+    "Test_Accuracy": 0.8621,
+    "Test_Precision": 1.0,
+    "Test_Recall": 0.75,
+    "Test_F1": 0.8571,
+    "Test_ROC_AUC": 0.9519
+  },
+  "feature_stats": {
+    "IS_HOME": {
+      "mean": 0.5141,
+      "win_mean": 0.5256,
+      "loss_mean": 0.5,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "OPS": {
+      "mean": 0.7655,
+      "win_mean": 0.8685,
+      "loss_mean": 0.64,
+      "min": 0.074,
+      "max": 1.4347
+    },
+    "HR": {
+      "mean": 1.3028,
+      "win_mean": 1.5128,
+      "loss_mean": 1.0469,
+      "min": 0.0,
+      "max": 4.0
+    },
+    "BB": {
+      "mean": 4.2746,
+      "win_mean": 4.8718,
+      "loss_mean": 3.5469,
+      "min": 0.0,
+      "max": 13.0
+    },
+    "SO": {
+      "mean": 7.9859,
+      "win_mean": 7.641,
+      "loss_mean": 8.4062,
+      "min": 2.0,
+      "max": 14.0
+    },
+    "ERR": {
+      "mean": 0.5704,
+      "win_mean": 0.5256,
+      "loss_mean": 0.625,
+      "min": 0.0,
+      "max": 4.0
+    },
+    "E_OPS": {
+      "mean": 0.7532,
+      "win_mean": 0.6161,
+      "loss_mean": 0.9204,
+      "min": 0.2367,
+      "max": 1.4646
+    },
+    "E_HR": {
+      "mean": 1.1479,
+      "win_mean": 0.7821,
+      "loss_mean": 1.5938,
+      "min": 0.0,
+      "max": 4.0
+    },
+    "E_BB": {
+      "mean": 3.8239,
+      "win_mean": 3.4359,
+      "loss_mean": 4.2969,
+      "min": 0.0,
+      "max": 14.0
+    },
+    "E_SO": {
+      "mean": 6.7183,
+      "win_mean": 7.2308,
+      "loss_mean": 6.0938,
+      "min": 2.0,
+      "max": 14.0
+    },
+    "E_ERR": {
+      "mean": 0.7887,
+      "win_mean": 0.7436,
+      "loss_mean": 0.8438,
+      "min": 0.0,
+      "max": 5.0
+    }
+  }
+}
